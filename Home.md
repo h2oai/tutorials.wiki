@@ -1,4 +1,3 @@
-![h2o-ai-logo-plain](.github/h2o-ai-logo-plain.png)
 
 ## AI-Tutorials
 
