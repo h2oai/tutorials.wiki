@@ -35,5 +35,18 @@ Fix issues, help clarify topics, update a tutorial to be compatible with newest 
 - [Contribute Tutorial Updates](https://github.com/h2oai/tutorials/blob/master/.github/contribute-tutorial-updates.md)
 - Write A New Tutorial (coming soon)
 
-If you'd rather simply suggest changes or fixes to make, or have an idea for a new tutorial you'd like to see, feel free to create a [new issue](https://github.com/h2oai/tutorials/issues)  and a community member will check it out.
+If you'd rather simply suggest changes or fixes to make, or have an idea for a new tutorial you'd like to see, feel free to create a [new issue](https://github.com/h2oai/tutorials/issues) and a community member will check it out.
+
+Include the following on your new issue message:
+
+~~~
+**Tutorial name**: <Add tutorial name here>
+**H2O.ai Product**: <Driverless AI, H2O-3, etc.>
+**Link to tutorial**: <Either a H2O.ai link or GitHub link works fine>
+
+### Description of issue:
+
+### Proposed fix (if any):
+
+~~~
 
