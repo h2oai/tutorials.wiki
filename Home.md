@@ -15,6 +15,19 @@ If you run into problems that prevent you from completing a tutorial, head on ov
 
 If you are certain there is an issue with the tutorial, please [create a new issue on Github](https://github.com/h2oai/tutorials/issues) and we will do our best to resolve resolve it.
 
+Include the following on your new issue message:
+
+~~~
+**Tutorial name**: <Add tutorial name here>
+**H2O.ai Product**: <Driverless AI, H2O-3, etc.>
+**Link to tutorial**: <Either a H2O.ai link or GitHub link works fine>
+
+### Description of issue:
+
+### Proposed fix (if any):
+
+~~~
+
 ## Interested In Contributing Updates Or New Tutorials?
 
 Fix issues, help clarify topics, update a tutorial to be compatible with newest releases, or even create a brand new tutorial!
