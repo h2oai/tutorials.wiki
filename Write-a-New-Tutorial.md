@@ -34,7 +34,7 @@ Include the following on your new issue message:
 
 ## Creating a New Tutorial
 
-As a jumping off point, the community has put together a [tutorial template](). You can also find it in your forked repository under the directory path /tutorials/templates/tutorial-template.
+As a jumping off point, the community has put together a [tutorial template](https://github.com/h2oai/tutorials/blob/master/Tutorial%20Template/tutorial-template/tutorial-template.md). You can also find it in your forked repository under the directory path /tutorials/templates/tutorial-template.
 
 The template includes stubs and explanations of required sections as well as snippets of common Markdown you can use. Feel free to copy this template and use it as a starting point for your new tutorial.
 
