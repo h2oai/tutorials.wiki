@@ -7,7 +7,7 @@ The H2O.ai community has provided a format to follow, and a corresponding templa
 ## Prerequisites
 
 -  Have experience with Markdown. If you are new to Markdown, visit [Appendix A: New to Markdown](#appendix-a-new-to-markdown)
--  Be familiar with [Contributing Tutorial Udpates](https://github.com/h2oai/tutorials/blob/master/.github/contribute-tutorial-updates.md)
+-  Be familiar with [Contributing Tutorial Updates](https://github.com/h2oai/tutorials/blob/master/.github/contribute-tutorial-updates.md)
 
 ## Outline
 - [Create a New Issue](#create-a-new-issue)
